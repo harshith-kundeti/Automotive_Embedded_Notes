@@ -1,0 +1,13 @@
+# C Programming
+# Embedded C -> Programming/ Accessing firmware using C
+
+# Key focus on Memory layout, Memory access, Pointers, Bit manipulation
+
+
+
+#		MEMORY LAYOUT		#
+#	1. Code Segment
+#	2. Data Segment -> Initialized data, Uninitialized data
+#	3. Stack
+#	4. Heap
+
